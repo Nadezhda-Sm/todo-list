@@ -33,3 +33,39 @@ button {
     color: white;
     border: none;
 }
+
+@media (max-width: 768px) {
+    li {
+        flex-direction: column;
+        gap: 10px;
+        padding: 15px;
+    }
+    
+    button {
+        padding: 8px 16px;
+        font-size: 14px;
+    }
+    
+    input {
+        width: 80%;
+        padding: 10px;
+        margin-bottom: 10px;
+    }
+    
+    h1 {
+        font-size: 24px;
+    }
+}
+
+
+li {
+    padding: 10px;
+    margin-bottom: 10px;
+    background-color: white;
+}
+
+li span {
+    flex-grow: 1;
+    text-align: left;
+    padding-left: 10px;
+}
